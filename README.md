@@ -34,6 +34,8 @@ The servo runs from 5 V, not the ESP32's 3.3 V pin, and all grounds are connecte
 3. Open `WiFiLightSwitch/WiFiLightSwitch.ino`, select your ESP32 board, and upload.
 4. Open `http://lightswitch.local` from a device on the same Wi-Fi.
 
+<img src="images/light-switch-phone.jpg" alt="Control page on a phone" width="260">
+
 ## Security note
 
 The control page has no login, so anyone on the same Wi-Fi network can flip the light. That's fine for a home network but not for a shared one.
