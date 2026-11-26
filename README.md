@@ -4,6 +4,10 @@ An ESP32 serves a small web page with **Turn On** and **Turn Off** buttons. Pres
 
 Personal project, November 2026.
 
+<a href="media/light-switch-demo.mp4"><img src="media/light-switch-demo-poster.jpg" alt="Demo: tapping Turn On / Turn Off on a tablet flips the room light" width="300"></a>
+
+*Click the frame above to watch the demo: tapping Turn On / Turn Off on a tablet flips the room light.*
+
 <p>
   <img src="images/light-switch-mounted.jpg" alt="Servo mounted over the wall switch" width="49%">
   <img src="images/light-switch-breadboard.jpg" alt="ESP32 and USB-C power on the breadboard" width="49%">
